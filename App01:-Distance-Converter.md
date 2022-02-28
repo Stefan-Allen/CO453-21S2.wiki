@@ -42,8 +42,7 @@ Only one of the the following features is required to achieve an outstanding app
 ![Activity Diagram](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App01/Wiki/Screenshot%202022-02-28%20(6).png)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
-
-
+![Activity Diagram](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App01/Wiki/Screenshot%202022-02-28%20(7).png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
