@@ -85,14 +85,14 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Passed | "Please enter valid input." |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Passed | "Can not input negitive number." |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Passed | "Please enter valid input." |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Could have a mobile app for mobile devices 
+2. Could have a GUI for better user experience 
+3. Could a feature to implement new conversions easier  
+4. After an error has occurred it could show the error and reset the user to still be able to use it rather than ending the session 
+5. An extension could be being built into a website for users to be able to have easy access to it when they need 
