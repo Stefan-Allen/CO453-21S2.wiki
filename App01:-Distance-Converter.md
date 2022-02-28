@@ -59,11 +59,11 @@ and the system display a sensible error message and prompts the user again.
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
 
-![Screen Shot](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App01/Wiki/Screenshot%202022-02-28%20(4).png)
+![Screen Shot](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App01/Wiki/Screenshot%202022-02-28%20(3).png)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![Screen Shot](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App01/Wiki/Screenshot%202022-02-28%20(4).png)
 ## Feature Testing
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
