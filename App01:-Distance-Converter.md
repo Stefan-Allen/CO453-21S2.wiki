@@ -78,10 +78,10 @@ For the advanced features there should be 6 unit tests and the screen shot below
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | Miles = 1 | Feet = 5280 | 5280 | Passed |
 | 02 | Feet to Miles | Feet = 5280 | Miles = 1 | 1 | Passed |
-| 03 | Kelometer to Feet | Kelometer = 5 | Feet = 16393 | 16393 | Passed |
-| 04 | Metres to Miles | metres = 3218.69 | Miles = 2.0 | 2 | Passed |
-| 05 | Millimeters to feet | Millimeter = 1000 | Feet = 3.28084 | 3.28084 | Passed |
-| 06 | Inch to meters | Inch = 15 | Meters = 1.25 | 1.25 | Passed |
+| 03 | Kelometer to Feet | Kelometer = 1 | Feet = 3280.8398950131 | 3280.8398950131 | Passed |
+| 04 | Metres to Miles | metres = 3218.688 | Miles = 2 | 2 | Passed |
+| 05 | Millimeters to feet | Millimeter = 1000 | Feet = 3.2808398950131 | 3.2808398950131 | Passed |
+| 06 | Inch to meters | Inch = 100 | Meters = 2.54 | 2.54 | Passed |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
