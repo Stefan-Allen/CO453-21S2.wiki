@@ -66,11 +66,20 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | BMI = 17 | No issue |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | BMI = 18 | No issue |
-
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+| 01 | Imperial | Height = 5'4", Weight = 100lb | BMI = 17 | 17 Underweight | No issue  |
+| 02 | Imperial | Height = 5'5", Weight = 110lb | BMI = 18 | 18 Underweight | No issue  |
+| 03 | Imperial | Height = 5'6", Weight = 120lb | BMI = 19 | 19 Normal | No issue  |
+| 04 | Imperial | Height = 5'7", Weight = 130lb | BMI = 20 | 20 Normal | No issue  |
+| 05 | Imperial | Height = 5'8", Weight = 140lb | BMI = 21 | 21 Normal | No issue  |
+| 06 | Imperial | Height = 5'9", Weight = 150lb | BMI = 22 | 22 Normal | No issue  |
+| 07 | Imperial | Height = 5'10", Weight = 160lb | BMI = 23 | 23 Normal | No issue  |
+| 08 | Imperial | Height = 5'11", Weight = 170lb | BMI = 24 | 24 Normal | No issue  |
+| 09 | Imperial | Height = 6'1", Weight = 180lb | BMI = 25 | 25 Normal | No issue  |
+| 10 | Imperial | Height = 6'2", Weight = 190lb | BMI = 24 | 24 Normal | No issue  |
+| 11 | Imperial | Height = 6'3", Weight = 200lb | BMI = 24 | 24 Normal | No issue  |
+| 12 | Imperial | Height = 6'4", Weight = 210lb | BMI = 25 | 25 Overweight Range | No issue  |
+| 13 | Imperial | Height = 6'5", Weight = 300lb | BMI = 35 | 28 Class II Obese Range | No issue  |
+| 13 | Imperial | Height = 6'5", Weight = 500lb | BMI = 59 | 59 Class III Obese Range | No issue  |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
