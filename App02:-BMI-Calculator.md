@@ -80,7 +80,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 12 | Imperial | Height = 6'4", Weight = 210lb | BMI = 25 | 25 Overweight Range | No issue  |
 | 13 | Imperial | Height = 6'5", Weight = 300lb | BMI = 35 | 28 Class II Obese Range | No issue  |
 | 14 | Imperial | Height = 6'5", Weight = 500lb | BMI = 59 | 59 Class III Obese Range | No issue  |
-
 | 01 | Metric | Height = 164.5cm, Weight = 45kg | BMI = 17 | 17 Underweight | No issue  |
 | 02 | Metric | Height = 167.5cm, Weight = 49kg | BMI = 18 | 18 Underweight | No issue  |
 | 03 | Metric | Height = 170.5cm, Weight = 54kg | BMI = 19 | 19 Normal | No issue  |
