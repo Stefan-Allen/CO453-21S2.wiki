@@ -33,11 +33,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 **Imperial Units:** weight in stones and pounds, height in feet and inches    
 **Metric Units:** weight in Kilograms, height in metres
 
-![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
-
 ## Outstanding Features (85%)
 9. A Mobile Phone App version of the calculator or
 10. Adding adjustments for BAME, and Children
+
+![Imperial BMI Units](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App02/Wiki/Screenshot%202022-03-09%20180251%20(01).png)
+![Imperial BMI Units](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App02/Wiki/Screenshot%202022-03-09%20180422%20(02).png)
 
 ## Design
 ### UML Activity Diagram
