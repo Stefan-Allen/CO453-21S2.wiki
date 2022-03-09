@@ -79,8 +79,23 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 11 | Imperial | Height = 6'3", Weight = 200lb | BMI = 24 | 24 Normal | No issue  |
 | 12 | Imperial | Height = 6'4", Weight = 210lb | BMI = 25 | 25 Overweight Range | No issue  |
 | 13 | Imperial | Height = 6'5", Weight = 300lb | BMI = 35 | 28 Class II Obese Range | No issue  |
-| 13 | Imperial | Height = 6'5", Weight = 500lb | BMI = 59 | 59 Class III Obese Range | No issue  |
+| 14 | Imperial | Height = 6'5", Weight = 500lb | BMI = 59 | 59 Class III Obese Range | No issue  |
 
+| 01 | Metric | Height = 164.5cm, Weight = 45kg | BMI = 17 | 17 Underweight | No issue  |
+| 02 | Metric | Height = 167.5cm, Weight = 49kg | BMI = 18 | 18 Underweight | No issue  |
+| 03 | Metric | Height = 170.5cm, Weight = 54kg | BMI = 19 | 19 Normal | No issue  |
+| 04 | Metric | Height = 173.5cm, Weight = 57kg | BMI = 20 | 20 Normal | No issue  |
+| 05 | Metric | Height = 176.5cm, Weight = 61kg | BMI = 21 | 21 Normal | No issue  |
+| 06 | IMetric | Height = 179.5cm, Weight = 65kg | BMI = 22 | 22 Normal | No issue  |
+| 07 | Metric | Height = 182.5cm, Weight = 69kg | BMI = 23 | 23 Normal | No issue  |
+| 08 | Metric | Height = 185.5cm, Weight = 73kg | BMI = 24 | 24 Normal | No issue  |
+| 09 | Metric | Height = 188.5cm, Weight = 77kg | BMI = 25 | 25 Normal | No issue  |
+| 10 | IMetric | Height = 191.5cm, Weight = 81kg | BMI = 24 | 24 Normal | No issue  |
+| 11 | Metric | Height = 194.5cm, Weight = 84kg | BMI = 24 | 24 Normal | No issue  |
+| 12 | Metric | Height = 197.5cm, Weight = 88kg | BMI = 25 | 25 Overweight Range | No issue  |
+| 13 | Metric | Height = 200cm, Weight = 136kg | BMI = 35 | 28 Class II Obese Range | No issue  |
+| 13 | Metric | Height = 200cm, Weight = 226kg | BMI = 59 | 59 Class III Obese Range | No issue  |
+Not included decimal number so not accurate but all working fine as expected
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Add a GUI interface 
