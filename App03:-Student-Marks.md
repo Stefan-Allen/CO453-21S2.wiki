@@ -25,22 +25,24 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+![App03](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App03/Test/(3).png)
 ### UML: Class Diagram 
-*to be inserted by the student*
+![App03](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App03/Test/(4).png)
 ## Testing
 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![App03](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App03/Test/(1).png)
+![App03](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App03/Test/(2).txt)
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
+![App03](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App03/Test/(2).png)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Could hold the student's data on a database so they can see their grades at any time 
+2. Could have a GUI
+3. Feedback section where the teachers should show how to hit the next band bracket 
+4. A feature to allow the grades to be updated or remark if needed 
+5. The app could allow schools to split the groups into different class sets that therein for the year
