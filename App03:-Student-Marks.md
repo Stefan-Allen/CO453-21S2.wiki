@@ -46,4 +46,4 @@ The first version of this application will allow a tutor to enter a single mark 
 2. Could have a GUI
 3. Feedback section where the teachers should show how to hit the next band bracket 
 4. A feature to allow the grades to be updated or remark if needed 
-5. The app could allow schools to split the groups into different class sets that therein for the year
+5. The app could allow schools to split the groups into different class sets that they are in for the year
