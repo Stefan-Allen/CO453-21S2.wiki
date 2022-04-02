@@ -53,8 +53,8 @@ The user can:-
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Could ask for stuff like age, general location or other for advertising or data reasons   
+2. Could have a feature for the privacy of which data can be used and what cant be 
+3. Add a feature to stop users from posting the same message for spam reasons
+4. Add a way to be able to interact with others through messaging directly  
+5. Add a way to beable to share a post to your feed of someone elses 
