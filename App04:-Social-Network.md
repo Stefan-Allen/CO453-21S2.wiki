@@ -33,13 +33,6 @@ The user can:-
 
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
-| 70-100 | A | First Class |
-| 60-69 | B | Upper Second Class |
-| 50-59 | C | Lower Second Class |
-| 40-49 | D | Third Class |
-| 0-39 | F | Fail |
-
-| ----- | ------- | ------- |
 | Output menu | Menu works for user | Passed |
 | Post message | make a post | Passed |
 | Post Image | make an Image post | Passed |
@@ -49,6 +42,7 @@ The user can:-
 | display posts by user | post displayed | Passed |
 | display all posts | posts displayed | Passed |
 | Quit | application quit | Passed |
+
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
