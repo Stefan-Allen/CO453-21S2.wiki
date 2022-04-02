@@ -27,7 +27,15 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://raw.githubusercontent.com/22135474/CO453-21S2/main/ConsoleAppProject/App04/Test/class.png)
 ## Testing (18 marks)
-1. ![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/Menu.png)
+![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/Menu.png)
+![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/Post%20message%20(01).png)
+![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/Post%20photo%20(02).png)
+![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/comment%20(03).png)
+![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/remove%20(04).png)
+![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/like(5).png)
+![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/find%20by%20user%20(6).png)
+![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/display%20all%20(7).png)
+![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/quit(8).png)
 ### Black Box Testing
 
 | Test | Expected outcome | pass/fail |
