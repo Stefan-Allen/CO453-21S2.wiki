@@ -31,7 +31,7 @@ The user can:-
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
 
-| Mark Range | Grade | Classification |
+| Test | Expected outcome | pass/fail |
 | :----: | :----: | ---- |
 | Output menu | Menu works for user | Passed |
 | Post message | make a post | Passed |
