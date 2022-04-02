@@ -30,6 +30,15 @@ The user can:-
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
+
+| Mark Range | Grade | Classification |
+| :----: | :----: | ---- |
+| 70-100 | A | First Class |
+| 60-69 | B | Upper Second Class |
+| 50-59 | C | Lower Second Class |
+| 40-49 | D | Third Class |
+| 0-39 | F | Fail |
+
 | ----- | ------- | ------- |
 | Output menu | Menu works for user | Passed |
 | Post message | make a post | Passed |
