@@ -27,7 +27,7 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://raw.githubusercontent.com/22135474/CO453-21S2/main/ConsoleAppProject/App04/Test/class.png)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+1. ![](https://github.com/22135474/CO453-21S2/blob/main/ConsoleAppProject/App04/Test/Menu.png)
 ### Black Box Testing
 
 | Test | Expected outcome | pass/fail |
