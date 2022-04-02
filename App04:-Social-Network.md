@@ -30,6 +30,7 @@ The user can:-
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
+| ----- | ------- | ------- |
 | Output menu | Menu works for user | Passed |
 | Post message | make a post | Passed |
 | Post Image | make an Image post | Passed |
