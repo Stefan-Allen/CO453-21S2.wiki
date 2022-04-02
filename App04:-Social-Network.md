@@ -30,7 +30,16 @@ The user can:-
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
-*NONE*
+| Output menu | Menu works for user | Passed |
+| Post message | make a post | Passed |
+| Post Image | make an Image post | Passed |
+| Add a comment | Comment added to post | Passed |
+| Remove post | Post removed from list | Passed |
+| Like/dislike post | Like/dislike added/removed | Passed |
+| display posts by user | post displayed | Passed |
+| display all posts | posts displayed | Passed |
+| Quit | application quit | Passed |
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
